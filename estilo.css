@@ -1,2 +1,76 @@
 .dark-mode{background-color: black;}
 body{background-color: white;}
+body{
+    background-image: url("assets/FOLKLORE.jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Helvetica, Verdana;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: black;
+    font-weight: bold;
+}
+#cabeçalho{
+    background-color: rgba(255, 247, 247, 0.8);
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+#cabeçalho nav ul{
+    display: flex;
+}
+#cabeçalho nav ul li{
+    list-style: none;
+    padding: 0 3rem;
+}
+#cabeçalho nav ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+#cabeçalho a:hover{
+    color: white;
+    background-color: rgb(57, 62, 75, 0.8);
+    font-weight: bold;
+}
+ul{
+    list-style: none;
+}
+#logo{
+    height: 60px;
+}
+#banner img{
+    width: 100%;
+}
+#menu{
+    background-color: rgba(255, 247, 247, 0.8);
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+#menu nav ul{
+    display: flex;
+}
+#menu nav ul li{
+    list-style: none;
+    padding: 0 3rem;
+}
+#menu nav ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+#menu a:hover{
+    color: white;
+    background-color: rgb(57, 62, 75, 0.8);
+    font-weight: bold;
+}
