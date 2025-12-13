@@ -1,5 +1,8 @@
 .dark-mode{background-color: black;}
 body{background-color: white;}
+html{
+    scroll-behavior: smooth;
+}
 body{
     background-image: url("assets/FOLKLORE.jfif");
     background-repeat: no-repeat;
@@ -14,18 +17,20 @@ h1{
     font-weight: bold;
 }
 #cabeçalho{
-    background-color: rgba(255, 247, 247, 0.8);
+    background-color: rgba(255, 247, 247, 0.9);
     display:flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 20px;
+    padding: 12px 20px;
+    position:relative;
+    min-height: 64px;
 }
 #cabeçalho nav ul{
     display: flex;
 }
 #cabeçalho nav ul li{
     list-style: none;
-    padding: 0 3rem;
+    padding: 0 1rem;
 }
 #cabeçalho nav ul li a{
     text-decoration: none;
@@ -44,16 +49,22 @@ ul{
 }
 #logo{
     height: 60px;
+    margin-left: -270px;
+    border-radius: 80%;
 }
 #banner img{
     width: 100%;
+    margin: 0;
+    display: block;
 }
 #menu{
-    background-color: rgba(255, 247, 247, 0.8);
+    background-color: rgba(255, 247, 247, 0.9);
     display:flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 20px;
     align-items: center;
     padding: 10px 20px;
+    margin: 0;
 }
 #menu nav ul{
     display: flex;
@@ -73,4 +84,43 @@ ul{
     color: white;
     background-color: rgb(57, 62, 75, 0.8);
     font-weight: bold;
+}
+.bloco-texto{
+    max-width:900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(255, 247, 247, 0.9);
+    text-align: center;
+    border-radius: 10px;
+}
+.img-vinil{
+    width: 40%;
+    height: 700px;
+}
+article a{
+    font-weight: bold;
+    color: black;
+}
+footer{
+    background-color: rgba(255, 247, 247, 0.9);
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    font-size: 0.9rem;
+}
+.btn-topo{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border-radius: 8px;
+    text-transform: none;
+    font-weight: bold;
+    opacity: 0.8;
+}
+.btn-topo:hover{
+    opacity: 1;
 }
